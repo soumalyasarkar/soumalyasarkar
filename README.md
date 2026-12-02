@@ -123,21 +123,21 @@ Sat, 31 Oct: 1 hr 4 mins
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-HTML                     15 mins             ██████░░░░░░░░░░░░░░░░░░░   24.66 % 
-YAML                     15 mins             ██████░░░░░░░░░░░░░░░░░░░   24.21 % 
-Markdown                 15 mins             ██████░░░░░░░░░░░░░░░░░░░   23.92 % 
-CSS                      9 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
-JavaScript               5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.03 % 
+C++                      4 hrs 31 mins       ████████████████░░░░░░░░░   65.66 % 
+CMake                    56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
+JSON                     32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
+Python                   30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
+TypeScript               20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
 
 🔥 Editors: 
-VS Code                  1 hr 3 mins         █████████████████████████   100.00 % 
+VS Code                  6 hrs 53 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    1 hr 3 mins         █████████████████████████   100.00 % 
+Linux                    6 hrs 53 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 01/11/2026 11:30:34 UTC
+ Last Updated on 02/12/2026 22:38:48 UTC
 <!--END_SECTION:waka-->
 
 
