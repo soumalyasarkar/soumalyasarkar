@@ -93,9 +93,9 @@ role   : artist / designer / dev
 **☀️ TODAY'S CODING**
 
 <!--WAKATIME_TODAY_TIME-->
-`2 hrs 50 mins`
+`16 mins`
 
-<sub>2026-11-01 · Asia/Kolkata</sub>
+<sub>2026-12-02 · Asia/Kolkata</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -103,13 +103,13 @@ role   : artist / designer / dev
 **📅 LAST 7 COMPLETED DAYS**
 
 ```text
-Sun, 25 Oct: 0 secs
-Mon, 26 Oct: 0 secs
-Tue, 27 Oct: 0 secs
-Wed, 28 Oct: 0 secs
-Thu, 29 Oct: 0 secs
-Fri, 30 Oct: 0 secs
-Sat, 31 Oct: 1 hr 4 mins
+Thu, 26 Nov: 52 mins
+Fri, 27 Nov: 16 mins
+Sat, 28 Nov: 5 hrs 21 mins
+Sun, 29 Nov: 8 mins
+Mon, 30 Nov: 33 mins
+Tue, 01 Dec: 1 hr 7 mins
+Wed, 02 Dec: 16 mins
 ```
 </td>
 </tr>
