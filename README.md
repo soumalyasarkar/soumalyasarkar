@@ -123,21 +123,21 @@ Thu, 03 Dec: 17 mins
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-C++                      4 hrs 31 mins       ████████████████░░░░░░░░░   65.66 % 
-CMake                    56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
-JSON                     32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
-Python                   30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
-TypeScript               20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
+C++                      4 hrs 31 mins       ███████████████░░░░░░░░░░   58.48 % 
+CMake                    58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+SQL                      51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
+JSON                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.61 % 
+HTML                     31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 53 mins       █████████████████████████   100.00 % 
+VS Code                  7 hrs 45 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    6 hrs 53 mins       █████████████████████████   100.00 % 
+Linux                    7 hrs 45 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 03/12/2026 19:48:06 UTC
+ Last Updated on 05/12/2026 01:10:15 UTC
 <!--END_SECTION:waka-->
 
 
