@@ -123,21 +123,20 @@ Tue, 08 Dec: 0 secs
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-HTML                     26 mins             ███████████████████░░░░░░   77.05 % 
-Kotlin                   3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
-JSON                     3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
-Markdown                 0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
-C++                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
+HTML                     10 mins             ███████████████░░░░░░░░░░   60.17 % 
+Kotlin                   3 mins              █████░░░░░░░░░░░░░░░░░░░░   21.18 % 
+JSON                     3 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.70 % 
+C++                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 
 🔥 Editors: 
-VS Code                  34 mins             █████████████████████████   100.00 % 
+VS Code                  17 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    34 mins             █████████████████████████   100.00 % 
+Linux                    17 mins             █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 09/12/2026 03:52:08 UTC
+ Last Updated on 10/12/2026 07:48:24 UTC
 <!--END_SECTION:waka-->
 
 
